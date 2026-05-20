@@ -1,0 +1,14 @@
+{
+  "name": "onchain-msg",
+  "version": "1.0.0",
+  "description": "Send on-chain messages on BNB Smart Chain (BSC)",
+  "main": "send_msg.js",
+  "type": "module",
+  "scripts": {
+    "start": "node send_msg.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "ethers": "^6.13.1"
+  }
+}

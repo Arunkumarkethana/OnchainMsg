@@ -1,0 +1,12 @@
+# Environment variables
+.env
+
+# Dependencies
+node_modules/
+
+# Foundry artifacts
+out/
+cache/
+
+# System files
+.DS_Store
